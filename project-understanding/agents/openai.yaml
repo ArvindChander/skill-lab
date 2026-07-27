@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Understanding"
+  short_description: "Explain code and projects with grounded evidence"
+  default_prompt: "Use $project-understanding to explain this repository for a first-time contributor."

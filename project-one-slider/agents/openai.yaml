@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project One-Slider"
+  short_description: "Create an evidence-backed executive slide"
+  default_prompt: "Use $project-one-slider to turn this repository into one verified executive PPTX slide."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Execution"
+  short_description: "Run long projects with persistent verification"
+  default_prompt: "Use $project-execution to break this project into verified stages and execute it."

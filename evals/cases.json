@@ -1,0 +1,122 @@
+[
+  {
+    "id": "understand-snippet",
+    "prompt": "Walk me through this retry function and explain its parameters and edge cases.",
+    "expected_skill": "project-understanding",
+    "expected_mode": "component"
+  },
+  {
+    "id": "understand-codebase",
+    "prompt": "I just joined this project. Explain the architecture and give me a reading path.",
+    "expected_skill": "project-understanding",
+    "expected_mode": "codebase"
+  },
+  {
+    "id": "understand-project",
+    "prompt": "Create an advanced project overview covering status, reports, artifacts, risks, and next steps.",
+    "expected_skill": "project-understanding",
+    "expected_mode": "project briefing"
+  },
+  {
+    "id": "understand-indexed",
+    "prompt": "Use the existing .ua graph to explain how authentication connects to persistence, but verify the important files.",
+    "expected_skill": "project-understanding",
+    "expected_mode": "indexed exploration"
+  },
+  {
+    "id": "decision-discover",
+    "prompt": "We are designing a multimodal sensor pipeline. What constraints and failure surfaces are we missing?",
+    "expected_skill": "decision-planner",
+    "expected_mode": "discover"
+  },
+  {
+    "id": "decision-choose",
+    "prompt": "Should we build the demo first or collect data first? We have six months.",
+    "expected_skill": "decision-planner",
+    "expected_mode": "choose"
+  },
+  {
+    "id": "decision-full",
+    "prompt": "Plan our migration to a new database and recommend an approach. We have not mapped the constraints yet.",
+    "expected_skill": "decision-planner",
+    "expected_mode": "full"
+  },
+  {
+    "id": "decision-reversible",
+    "prompt": "Compare these two vendors and tell me the cheapest experiment that would resolve the deciding uncertainty.",
+    "expected_skill": "decision-planner",
+    "expected_mode": "choose"
+  },
+  {
+    "id": "execute-research",
+    "prompt": "Help me run this research report end to end over several sessions, with persistent notes and verification.",
+    "expected_skill": "project-execution",
+    "expected_mode": "cross-domain"
+  },
+  {
+    "id": "execute-software",
+    "prompt": "Build this multi-phase feature and keep working until every acceptance test is verified.",
+    "expected_skill": "project-execution",
+    "expected_mode": "software"
+  },
+  {
+    "id": "execute-handoff",
+    "prompt": "Resume the project from its saved plan and tell me the next verified task.",
+    "expected_skill": "project-execution",
+    "expected_mode": "resume"
+  },
+  {
+    "id": "execute-nontrigger",
+    "prompt": "Rename this local variable and run the unit test.",
+    "expected_skill": null,
+    "expected_mode": "small task"
+  },
+  {
+    "id": "diagram-flow",
+    "prompt": "Draw a flowchart of this validation loop, including success and error exits.",
+    "expected_skill": "diagramming",
+    "expected_mode": "flowchart"
+  },
+  {
+    "id": "diagram-sequence",
+    "prompt": "Show how the client, API, auth service, and database interact during login.",
+    "expected_skill": "diagramming",
+    "expected_mode": "sequence"
+  },
+  {
+    "id": "diagram-data",
+    "prompt": "Visualize this database schema and its cardinalities.",
+    "expected_skill": "diagramming",
+    "expected_mode": "ER"
+  },
+  {
+    "id": "diagram-nontrigger",
+    "prompt": "What is the capital of Finland?",
+    "expected_skill": null,
+    "expected_mode": "factual"
+  },
+  {
+    "id": "slider-architecture",
+    "prompt": "Turn this repository into a one-slide executive architecture summary and give me the PPTX.",
+    "expected_skill": "project-one-slider",
+    "expected_mode": "architecture-centered"
+  },
+  {
+    "id": "slider-business",
+    "prompt": "Make a one-slider for leadership explaining the problem, solution, current evidence, and next step.",
+    "expected_skill": "project-one-slider",
+    "expected_mode": "problem-solution-impact"
+  },
+  {
+    "id": "slider-workflow",
+    "prompt": "Create exactly one PowerPoint slide summarizing this data pipeline.",
+    "expected_skill": "project-one-slider",
+    "expected_mode": "workflow pipeline"
+  },
+  {
+    "id": "slider-nontrigger",
+    "prompt": "Create a twelve-slide investor pitch deck.",
+    "expected_skill": null,
+    "expected_mode": "multi-slide"
+  }
+]

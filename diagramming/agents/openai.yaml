@@ -1,0 +1,4 @@
+interface:
+  display_name: "Diagramming"
+  short_description: "Create and validate explanatory diagrams"
+  default_prompt: "Use $diagramming to turn this workflow into a clear, validated diagram."

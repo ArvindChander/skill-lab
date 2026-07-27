@@ -1,0 +1,4 @@
+interface:
+  display_name: "Decision Planner"
+  short_description: "Surface constraints and simulate decisions"
+  default_prompt: "Use $decision-planner to evaluate this decision and recommend the safest next step."

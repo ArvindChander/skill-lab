@@ -1,0 +1,25 @@
+name: Validate skills
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate sources and eval catalog
+        run: python3 scripts/validate_skills.py
+      - name: Rebuild packages
+        run: python3 scripts/package_skills.py
+      - name: Validate packages
+        run: python3 scripts/validate_packages.py
+      - name: Confirm generated packages are current
+        run: git diff --exit-code -- dist

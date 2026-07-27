@@ -1,0 +1,8 @@
+# Notices
+
+Skill Lab contains original work and material adapted from or designed to interoperate with third-party projects.
+
+- `project-execution/references/coding-policy.md` adapts principles from [`multica-ai/andrej-karpathy-skills`](https://github.com/multica-ai/andrej-karpathy-skills), distributed under the MIT License. Copyright remains with its respective authors and contributors.
+- Other projects listed in `UPSTREAMS.md` are optional integrations or reviewed references. Their implementations are not vendored here.
+
+See `UPSTREAMS.md` for reviewed revisions, local integration boundaries, and license notes. Third-party names are used only to describe compatibility and do not imply endorsement.
